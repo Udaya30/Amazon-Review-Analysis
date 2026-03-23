@@ -1,0 +1,41 @@
+
+=========================================
+Project Reflection Questions & Answers
+=========================================
+
+Q1: What dataset did you use and what does it contain?
+A: I used the McAuley-Lab Amazon Reviews 2023 dataset from HuggingFace.
+   It contains Electronics product reviews and metadata including
+   ratings, review text, prices, and product titles.
+
+Q2: What sample size did you use and why?
+A: I used a sample size of 100 items from both the reviews and metadata
+   datasets to keep processing efficient while still having enough
+   data for meaningful analysis.
+
+Q3: What filters did you apply to clean the data?
+A: I filtered for products that:
+   - Have a title (not null)
+   - Have an average rating >= 4.5
+   - Have a price value (not null)
+
+Q4: What was the percentage of data retained after cleaning?
+A: The calculate_percentage function determined what portion of the
+   original 100 items met all three criteria for top products.
+
+Q5: What did the histogram show about price distribution?
+A: The histogram with KDE line showed the spread of prices among
+   highly rated products, revealing the most common price ranges.
+
+Q6: What did the scatterplot show about price vs rating?
+A: The scatterplot showed the relationship between product price
+   and average rating, helping identify if price affects ratings.
+
+Q7: What threshold did you use for highly rated products?
+A: I used a float threshold of 4.7 to narrow down the most
+   meaningful and highest rated products for the dashboard.
+
+Q8: What file formats did you save the final dataset in?
+A: I saved the final dataset in both CSV format (top_products.csv)
+   for readability and Parquet format (top_products.parquet)
+   for efficient data storage and analysis.
