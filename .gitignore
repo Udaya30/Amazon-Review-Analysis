@@ -1,0 +1,10 @@
+# Virtual environment
+.venv/
+__pycache__/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# System files
+.DS_Store
+Thumbs.db 
